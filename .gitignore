@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Large datasets, outputs & videos (GitHub size limits)
+data/
+violation_crops/
+flat_plates_debug/
+ket qua/
+video_kết quả/
+*.mp4
+*.avi
+*.webm
+*.mkv
+
+# Optional: ignore heavy model weights if using Git LFS or external releases
+# *.pt
+# *.onnx
+# *.rknn
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
